@@ -18,6 +18,7 @@ EXPECTED_SKILLS = [
     "prompt-and-skill-linter",
     "rag-chunking-and-eval-auditor",
     "llm-cost-and-model-router",
+    "security-pr-checklist",
 ]
 
 
