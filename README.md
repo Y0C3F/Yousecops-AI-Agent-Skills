@@ -23,6 +23,7 @@
 | [`rag-chunking-and-eval-auditor`](skills/rag-chunking-and-eval-auditor/SKILL.md) | Audit RAG chunking, hybrid BM25+vector retrieval, reranking & groundedness | ~340 tokens |
 | [`llm-cost-and-model-router`](skills/llm-cost-and-model-router/SKILL.md) | Cut LLM API spend by 50–80% via 3-tier routing, prefix caching & batch APIs | ~320 tokens |
 | [`security-pr-checklist`](skills/security-pr-checklist/SKILL.md) | Fast PR security scan for secrets, IDOR/RBAC, injection & CSV/XLSX formula guards | ~310 tokens |
+| [`ci-workflow-debugger`](skills/ci-workflow-debugger/SKILL.md) | Diagnose failing GitHub Actions workflows, cache misses & OS/path drift fast | ~290 tokens |
 
 ---
 
