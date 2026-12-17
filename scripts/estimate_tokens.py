@@ -2,6 +2,7 @@
 """Zero-dependency token budget estimator for repositories, prompts, and SKILL.md files."""
 
 import argparse
+import json
 import os
 import sys
 from pathlib import Path
@@ -58,6 +59,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Estimate LLM token footprint of files or repos.")
     parser.add_argument("path", nargs="?", default=".", help="File or directory to scan")
     parser.add_argument("--top", type=int, default=15, help="Number of largest files to display")
+    parser.add_argument("--json", action="store_true", help="Output machine-readable JSON")
     args = parser.parse_args()
 
     target = Path(args.path).resolve()
@@ -67,6 +69,16 @@ def main() -> int:
 
     rows = scan_path(target)
     total_tokens = sum(r[2] for r in rows)
+    if args.json:
+        payload = {
+            "root": target.name,
+            "file_count": len(rows),
+            "total_tokens": total_tokens,
+            "top_files": [{"file": r[0], "lines": r[1], "tokens": r[2]} for r in rows[: args.top]],
+        }
+        print(json.dumps(payload, indent=2))
+        return 0
+
     print(f"Scanned {len(rows)} text files in {target.name} | Total: ~{total_tokens:,} tokens\n")
     print(f"{'File':<55} {'Lines':>7} {'~Tokens':>10}")
     print("-" * 74)

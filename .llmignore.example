@@ -1,0 +1,17 @@
+# Copy to your repository root as .llmignore to keep AI coding agent context lean
+node_modules/
+.venv/
+venv/
+__pycache__/
+dist/
+build/
+coverage/
+.pytest_cache/
+*.min.js
+*.min.css
+*.map
+*.lock
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+*.log
