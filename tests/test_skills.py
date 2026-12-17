@@ -60,6 +60,15 @@ def main() -> int:
     )
     assert proc.returncode == 0, f"CLI failed: {proc.stderr}"
     assert "Total:" in proc.stdout
+
+    proc_json = subprocess.run(
+        [sys.executable, str(ROOT / "scripts" / "estimate_tokens.py"), str(ROOT), "--json"],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert proc_json.returncode == 0, f"CLI --json failed: {proc_json.stderr}"
+    assert '"total_tokens"' in proc_json.stdout
     print("\nALL SKILL & CLI TESTS PASSED!")
     return 0
 
