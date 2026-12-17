@@ -4,7 +4,9 @@
 ![Token Optimized](https://img.shields.io/badge/Token%20Budget-40--70%25%20Saved-10b981.svg)
 ![Compatible](https://img.shields.io/badge/Agents-Antigravity%20%7C%20Claude%20Code%20%7C%20Cursor%20%7C%20Codex%20%7C%20Gemini%20CLI-6366f1.svg)
 
-**General-purpose, token-optimized `SKILL.md` collection & CLI** for AI coding agents. Designed to cut LLM token waste by 40–70%, prevent context bloat, map unfamiliar codebases fast, triage massive logs, and run high-signal diff reviews across **Antigravity, Claude Code, Cursor, OpenAI Codex, and Gemini CLI**.
+**General-purpose, token-optimized `SKILL.md` collection, Live Token & Cost Calculator, and Python CLI** for AI coding agents. Designed to cut LLM token waste by 40–80%, optimize RAG retrieval, route LLM tiers for cost efficiency, map unfamiliar codebases fast, and run high-signal diff reviews across **Antigravity, Claude Code, Cursor, OpenAI Codex, and Gemini CLI**.
+
+- **Live Web Tool (GitHub Pages):** `https://y0c3f.github.io/Yousecops-AI-Agent-Skills/`
 
 ---
 
@@ -17,7 +19,9 @@
 | [`smart-codebase-mapper`](skills/smart-codebase-mapper/SKILL.md) | Map any unfamiliar repository in <5 tool calls + Mermaid architecture diagram | ~220 tokens |
 | [`diff-first-code-reviewer`](skills/diff-first-code-reviewer/SKILL.md) | High-signal `git diff` review rubric (`Blocker / Major / Minor / Nit`) with zero filler | ~230 tokens |
 | [`log-and-error-triage`](skills/log-and-error-triage/SKILL.md) | Deduplicate stack traces, isolate root cause, produce minimal repro + regression test | ~210 tokens |
-| [`prompt-and-skill-linter`](skills/prompt-and-skill-linter/SKILL.md) | Audit & compress bloated `CLAUDE.md` / `AGENTS.md` / `SKILL.md` instructions | ~200 tokens |
+| [`prompt-and-skill-linter`](skills/prompt-and-skill-linter/SKILL.md) | Audit & compress bloated `CLAUDE.md` / `AGENTS.md` / `SKILL.md` instructions | ~250 tokens |
+| [`rag-chunking-and-eval-auditor`](skills/rag-chunking-and-eval-auditor/SKILL.md) | Audit RAG chunking, hybrid BM25+vector retrieval, reranking & groundedness | ~340 tokens |
+| [`llm-cost-and-model-router`](skills/llm-cost-and-model-router/SKILL.md) | Cut LLM API spend by 50–80% via 3-tier routing, prefix caching & batch APIs | ~320 tokens |
 
 ---
 

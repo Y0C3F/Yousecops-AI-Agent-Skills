@@ -16,6 +16,8 @@ EXPECTED_SKILLS = [
     "diff-first-code-reviewer",
     "log-and-error-triage",
     "prompt-and-skill-linter",
+    "rag-chunking-and-eval-auditor",
+    "llm-cost-and-model-router",
 ]
 
 
