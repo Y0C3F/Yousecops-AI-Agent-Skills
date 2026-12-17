@@ -19,6 +19,7 @@ EXPECTED_SKILLS = [
     "rag-chunking-and-eval-auditor",
     "llm-cost-and-model-router",
     "security-pr-checklist",
+    "ci-workflow-debugger",
 ]
 
 
